@@ -10,7 +10,7 @@ struct FPropertyPathNodeInternalTestStruct
 {
 	GENERATED_BODY()
 
-	UPROPERTY(EditAnywhere)
+	UPROPERTY(EditAnywhere, Category=DetailsViewExtensionTests)
 	FName EditableName;
 
 	UPROPERTY()
@@ -22,16 +22,16 @@ struct FPropertyPathNodeTestStruct
 {
 	GENERATED_BODY()
 
-	UPROPERTY(EditAnywhere)
+	UPROPERTY(EditAnywhere, Category=DetailsViewExtensionTests)
 	bool bEditableBool = true;
 
-	UPROPERTY(EditDefaultsOnly)
+	UPROPERTY(EditDefaultsOnly, Category=DetailsViewExtensionTests)
 	TArray<int32> EditableIntArray;
 
-	UPROPERTY(EditDefaultsOnly)
-	FVector EditableVector3;
+	UPROPERTY(EditDefaultsOnly, Category=DetailsViewExtensionTests)
+	FVector EditableVector3 = FVector::Zero();
 
-	UPROPERTY(EditDefaultsOnly)
+	UPROPERTY(EditDefaultsOnly, Category=DetailsViewExtensionTests)
 	FPropertyPathNodeInternalTestStruct EditableStruct;
 
 	UPROPERTY()

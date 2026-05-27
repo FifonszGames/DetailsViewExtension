@@ -2,10 +2,9 @@
 
 
 #include "DetailsViewExtensionUtils.h"
-
-class FPropertyEditorModule;
-class FStructViewerModule;
-class FClassViewerModule;
+#include "ClassViewerModule.h"
+#include "PropertyEditorModule.h"
+#include "StructViewerModule.h"
 
 namespace DetailsViewExtensionUtils
 {
